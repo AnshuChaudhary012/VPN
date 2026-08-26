@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-Rubik: "Rubik", sans-serif;
+  /* colors here  */
+  --color-links: #4f5665;
+  --color-si: #0b132a;
+  --color-red-light: #f53855;
+  --color-red-38: #f53838;
+  --color-blue-32: #0b132a;
+  --color-border: #dddddd;
+  --color-border-hover: #f53838;
+
+  /* using in color like text-blue bg-red etc */
+  --color-custom-blue: #1a9fff;
+  /* only for spacing in mt pt p m in gap  etc */
+  --spacing-custom-9: 9px;
+  --spacing-custom-10: 10px;
+  --spacing-custom-13: 13px;
+  --spacing-custom-17: 17px;
+  --spacing-custom-18: 18px;
+  --spacing-custom-25: 25px;
+  --spacing-custom-26: 26px;
+  --spacing-custom-29: 29px;
+  --spacing-custom-30: 30px;
+  --spacing-custom-31: 31px;
+  --spacing-custom-34: 34px;
+  --spacing-custom-37: 37px;
+  --spacing-custom-40: 40px;
+  --spacing-custom-42: 42px;
+  --spacing-custom-45: 45px;
+  --spacing-custom-46: 46px;
+  --spacing-custom-50: 50px;
+  --spacing-custom-55: 55px;
+  --spacing-custom-63: 63px;
+  --spacing-custom-73: 73px;
+  --spacing-custom-80: 80px;
+  --spacing-custom-150: 150px;
+  --spacing-custom-170: 170px;
+  /* for shadows only */
+  --shadow-header: 0px 4px 35px 0px #00000014;
+  /* it will use inside mx-w-...  */
+  --container-vpn: 1172px;
+  --container-plans: 1182px;
+  --container-card: 330px;
+  --container-555: 555px;
+  --container-448: 448px;
+  --container-1136: 1136px;
+  --z-100: 100;
+  /* leading or line-height in percentage */
+  --leading-100: 100%;
+  --leading-115: 115%;
+  --leading-119: 119%;
+  --leading-120: 120%;
+  --leading-140: 140%;
+  --leading-150: 150%;
+  --leading-156: 156.25%;
+  --leading-133: 133%;
+  --leading-167: 167%;
+  --leading-180: 180%;
+  --leading-188: 188%;
+  --leading-192: 192%;
+  --leading-200: 200%;
+
+  /* below custom rounded prop */
+  --radius-custom: 10px;
+  --radius-custom5: 50px;
+}
