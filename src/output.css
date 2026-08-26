@@ -266,8 +266,17 @@
   .mx-4 {
     margin-inline: calc(var(--spacing) * 4);
   }
+  .mx-\[72px\] {
+    margin-inline: 72px;
+  }
   .mx-auto {
     margin-inline: auto;
+  }
+  .my-\[72px\] {
+    margin-block: 72px;
+  }
+  .mt-3 {
+    margin-top: calc(var(--spacing) * 3);
   }
   .mt-4 {
     margin-top: calc(var(--spacing) * 4);
@@ -284,6 +293,15 @@
   .mt-10 {
     margin-top: calc(var(--spacing) * 10);
   }
+  .mt-14 {
+    margin-top: calc(var(--spacing) * 14);
+  }
+  .mt-14\.5 {
+    margin-top: calc(var(--spacing) * 14.5);
+  }
+  .mt-15 {
+    margin-top: calc(var(--spacing) * 15);
+  }
   .mt-16 {
     margin-top: calc(var(--spacing) * 16);
   }
@@ -293,8 +311,35 @@
   .mt-19\.5 {
     margin-top: calc(var(--spacing) * 19.5);
   }
+  .mt-27 {
+    margin-top: calc(var(--spacing) * 27);
+  }
+  .mt-29 {
+    margin-top: calc(var(--spacing) * 29);
+  }
+  .mt-31 {
+    margin-top: calc(var(--spacing) * 31);
+  }
+  .mt-31\.5 {
+    margin-top: calc(var(--spacing) * 31.5);
+  }
+  .mt-32 {
+    margin-top: calc(var(--spacing) * 32);
+  }
+  .mt-34 {
+    margin-top: calc(var(--spacing) * 34);
+  }
+  .mt-\[10\] {
+    margin-top: 10;
+  }
+  .mt-\[58px\] {
+    margin-top: 58px;
+  }
   .mt-\[78px\] {
     margin-top: 78px;
+  }
+  .mt-\[108px\] {
+    margin-top: 108px;
   }
   .mt-custom-55 {
     margin-top: var(--spacing-custom-55);
@@ -311,6 +356,9 @@
   .mb-3 {
     margin-bottom: calc(var(--spacing) * 3);
   }
+  .mb-3\.75 {
+    margin-bottom: calc(var(--spacing) * 3.75);
+  }
   .mb-4 {
     margin-bottom: calc(var(--spacing) * 4);
   }
@@ -319,6 +367,15 @@
   }
   .mb-11 {
     margin-bottom: calc(var(--spacing) * 11);
+  }
+  .mb-14 {
+    margin-bottom: calc(var(--spacing) * 14);
+  }
+  .mb-14\.5 {
+    margin-bottom: calc(var(--spacing) * 14.5);
+  }
+  .mb-18 {
+    margin-bottom: calc(var(--spacing) * 18);
   }
   .mb-22 {
     margin-bottom: calc(var(--spacing) * 22);
@@ -332,8 +389,17 @@
   .mb-32\.5 {
     margin-bottom: calc(var(--spacing) * 32.5);
   }
+  .mb-\[15\] {
+    margin-bottom: 15;
+  }
+  .mb-\[15px\] {
+    margin-bottom: 15px;
+  }
   .mb-\[50px\] {
     margin-bottom: 50px;
+  }
+  .mb-\[72px\] {
+    margin-bottom: 72px;
   }
   .mb-custom-10 {
     margin-bottom: var(--spacing-custom-10);
@@ -455,6 +521,9 @@
   .max-w-107 {
     max-width: calc(var(--spacing) * 107);
   }
+  .max-w-127 {
+    max-width: calc(var(--spacing) * 127);
+  }
   .max-w-152 {
     max-width: calc(var(--spacing) * 152);
   }
@@ -487,6 +556,9 @@
   }
   .max-w-1136 {
     max-width: var(--container-1136);
+  }
+  .max-w-\[508px\] {
+    max-width: 508px;
   }
   .max-w-card {
     max-width: var(--container-card);
@@ -965,8 +1037,14 @@
     .max-lg\:h-\[50px\] {
       height: 50px;
     }
+    .max-lg\:h-custom-50 {
+      height: var(--spacing-custom-50);
+    }
     .max-lg\:w-\[50px\] {
       width: 50px;
+    }
+    .max-lg\:w-custom-50 {
+      width: var(--spacing-custom-50);
     }
   }
   @media (width < 48rem) {
@@ -996,6 +1074,9 @@
     .max-sm\:w-6 {
       width: calc(var(--spacing) * 6);
     }
+    .max-sm\:w-18\.5 {
+      width: calc(var(--spacing) * 18.5);
+    }
     .max-sm\:w-\[74px\] {
       width: 74px;
     }
@@ -1004,6 +1085,14 @@
     }
     .max-sm\:grid-cols-1 {
       grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+    .max-sm\:pb-5 {
+      padding-bottom: calc(var(--spacing) * 5);
+    }
+  }
+  @media (width >= 1430px) {
+    .min-\[1430px\]\:ms-custom-150 {
+      margin-inline-start: var(--spacing-custom-150);
     }
   }
   @media (width >= 40rem) {
@@ -1147,14 +1236,23 @@
     }
   }
   @media (width >= 80rem) {
+    .xl\:ms-33\.5 {
+      margin-inline-start: calc(var(--spacing) * 33.5);
+    }
     .xl\:ms-\[134px\] {
       margin-inline-start: 134px;
     }
     .xl\:ms-custom-150 {
       margin-inline-start: var(--spacing-custom-150);
     }
+    .xl\:mt-21 {
+      margin-top: calc(var(--spacing) * 21);
+    }
     .xl\:mt-25\.75 {
       margin-top: calc(var(--spacing) * 25.75);
+    }
+    .xl\:mt-\[84px\] {
+      margin-top: 84px;
     }
     .xl\:mb-15 {
       margin-bottom: calc(var(--spacing) * 15);
